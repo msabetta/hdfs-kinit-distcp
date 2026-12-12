@@ -1,0 +1,5 @@
+*.keytab
+*.out
+*.log
+esiti_distcp_*.log
+path_falliti.txt
